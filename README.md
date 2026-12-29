@@ -7,3 +7,5 @@ A short, ten minute quick pass code review. It takes a code snippet and returns 
 Use the `/code-review-quick` command followed by the details the skill needs, or say "Quick review this code" or "Check this snippet fast".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
